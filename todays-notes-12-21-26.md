@@ -7,6 +7,8 @@ critical infastructer like hospitals, power grids, finacial sys, and  water sys.
 
 
 CIA triad:
+
+
 Confidentaility: protecting personal info from unauthorized access and securing and only having the authorized people to access that data. 
 
 Inegrity: securing the info is correct and making sure that is is right, complete, and hasnt been changed 
